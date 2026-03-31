@@ -14,9 +14,13 @@ Completing first aid and CPR courses shows a candidate’s willingness to invest
 
 ### Benefits Beyond the Workplace
 The advantages of first aid and CPR training extend beyond employment. Trained individuals can assist in community emergencies, family health situations, or public incidents, making them more adaptable and valuable in diverse environments.
+
 **Confidence in Emergencies**
+
 Training provides the knowledge and confidence to handle high-pressure situations calmly. Employers appreciate candidates who can stay composed during emergencies, as it reassures both coworkers and clients of safety readiness.
+
 **Long-Term Career Growth**
+
 Skills gained from first aid and CPR courses can lead to advanced certifications and career opportunities in healthcare, emergency response, and occupational safety. Such credentials enhance a professional profile and open doors for promotions or specialised roles.
 
 FAQs
